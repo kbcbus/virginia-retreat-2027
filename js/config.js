@@ -24,7 +24,7 @@ window.RETREAT = {
   // ※ 아래 날짜는 받은 스케줄 이미지 그대로입니다. 실제 날짜로 바꿔주세요.
   schedule: [
     {
-      label: "Day 1", date: "2025-02-14", weekday: "금",
+      label: "Day 1", date: "2025-02-05", weekday: "금",
       items: [
         { time: "19:00", title: "Check in", kind: "info" },
         { time: "20:00", end: "22:00", title: "개회예배", kind: "worship" },
@@ -33,7 +33,7 @@ window.RETREAT = {
       ]
     },
     {
-      label: "Day 2", date: "2025-02-15", weekday: "토",
+      label: "Day 2", date: "2025-02-06", weekday: "토",
       items: [
         { time: "08:00", title: "아침식사", kind: "meal" },
         { time: "09:00", end: "11:00", title: "아침예배", kind: "worship" },
@@ -50,7 +50,7 @@ window.RETREAT = {
       ]
     },
     {
-      label: "Day 3", date: "2025-02-16", weekday: "일",
+      label: "Day 3", date: "2025-02-07", weekday: "일",
       items: [
         { time: "09:00", title: "아침식사", kind: "meal" },
         { time: "10:00", title: "폐회예배", kind: "worship" },
